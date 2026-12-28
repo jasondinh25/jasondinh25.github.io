@@ -3,7 +3,6 @@ title: My First Blog
 categories: [Computer Science]
 tags: [Personal Website]
 ---
-# My First Blog!
 
 ## The creation of this page
 
