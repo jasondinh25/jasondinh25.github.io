@@ -1,5 +1,5 @@
 ---
-layout: categories
+layout: Blogs
 icon: fas fa-stream
 order: 1
 ---
