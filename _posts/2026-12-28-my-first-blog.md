@@ -3,6 +3,7 @@ title: My First Blog
 categories: [Computer Science]
 tags: [Personal Website]
 math: true
+mermaid: true
 ---
 
 <img width="2100" height="1422" alt="GA-Tech_Experiential-Path-e1692376799915" src="https://github.com/user-attachments/assets/2cb685c3-fb0f-4261-81b8-5a22b49587e9" />
@@ -17,8 +18,10 @@ I learned a little bit about the Java language today! It's similar to Python in 
 
 ## Testing 
 
+### Math
 $$
 \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n
+x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a}
 $$
 
 ```cpp
