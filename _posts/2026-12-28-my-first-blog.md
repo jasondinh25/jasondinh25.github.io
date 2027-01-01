@@ -6,6 +6,15 @@ math: true
 mermaid: true
 ---
 
+> Have a Happy New Year!
+{: prompt-tip}
+<!-- 
+{: prompt-info}
+{: prompt-warning}
+{: prompt-danger}
+-->
+
+<!-- paste images -->
 <img width="2100" height="1422" alt="GA-Tech_Experiential-Path-e1692376799915" src="https://github.com/user-attachments/assets/2cb685c3-fb0f-4261-81b8-5a22b49587e9" />
 
 ## The Creation of This Page
@@ -44,7 +53,7 @@ flowchart TD
     B -->|Instruction|C[Excute]
     C --> |Repeat|A
 ```
-
+### Tables
 | A | B | AND |
 |---|---|-----|
 | 0 | 0 | 0 |
