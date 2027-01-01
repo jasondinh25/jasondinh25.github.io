@@ -40,13 +40,9 @@ I learned a little bit about the Java language today! It's similar to Python in 
 
 ### Math
 
-$$
-\sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n
-$$
+$$ \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n $$
 
-$$
-x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a}
-$$
+$$ x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a} $$
 
 ### Code
 ```cpp
