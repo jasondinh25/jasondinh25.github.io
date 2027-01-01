@@ -4,12 +4,17 @@ categories: [Computer Science]
 tags: [Personal Website]
 ---
 
-## The creation of this page
+## The Creation of This Page
 
 Ok, so I'm in the process of making this page and I think it's about done. I'm pretty new to Github so setting this up was different. I used Chirpy, which is like a template that will handle lots of the blog stuff for you.
 
 ## Learning Java
 
 I learned a little bit about the Java language today! It's similar to Python in the way it's implemented underneath, where it has to get compiled into bytecode first and then get fed into a virtual machine to get executed. Do I really understand how it works yet? Not really, but what I know now is that the bytecode acts as the instruction set for the JVM or Python Interpreter. That's enough for now. It'll make more sense when we get to CS 4240 at GT. But Java was interesting where the main function was actually a method within the "main class". I guess functions don't really exist in Java and there's just methods. It's similar to C++ in that it's statically typed and similar to python in it's compilation and object references.
+
+# Testing 
+## Testing
+
+### Testing
 
 
