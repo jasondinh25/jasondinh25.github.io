@@ -19,17 +19,15 @@ I learned a little bit about the Java language today! It's similar to Python in 
 ## Testing 
 
 ### Math
-$$
-\sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n
-x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a}
-$$
+$$ \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n $$
+$$ x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a} $$
 
+### Code
 ```cpp
 int main () {
   Student freshman("Alex", 15, true);
   }
 ```
-
 ```cpp
 int main () {
   std::cout << "Hello World" << '\n';
@@ -37,6 +35,15 @@ int main () {
   }
 ```
 {: file="main.cpp"}
+
+### Mermaid
+<!-- mermaid: true -->
+```mermaid
+flowchart TD
+    A[Fetch] -->|Instruction Address| B[Decode]
+    B -->|Instruction|C[Excute]
+    C --> |Repeat|A
+```
 
 | A | B | AND |
 |---|---|-----|
