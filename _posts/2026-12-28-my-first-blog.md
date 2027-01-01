@@ -6,7 +6,6 @@ math: true
 mermaid: true
 ---
 
-
 > This is a warning
 {: .prompt-warning}
 
@@ -18,6 +17,7 @@ mermaid: true
 
 > This is danger
 {: .prompt-danger}
+
 <!-- 
 {: .prompt-tip}
 {: .prompt-info}
