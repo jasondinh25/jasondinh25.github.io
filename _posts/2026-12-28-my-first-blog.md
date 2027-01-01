@@ -6,9 +6,20 @@ math: true
 mermaid: true
 ---
 
-> Have a Happy New Year!
+
+> This is a warning
+{: prompt-warning}
+
+> This is a tip
 {: prompt-tip}
+
+> This is info
+{: prompt-info}
+
+> This is danger
+{: prompt-danger}
 <!-- 
+{: prompt-tip}
 {: prompt-info}
 {: prompt-warning}
 {: prompt-danger}
@@ -28,8 +39,14 @@ I learned a little bit about the Java language today! It's similar to Python in 
 ## Testing 
 
 ### Math
-$$ \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n $$
-$$ x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a} $$
+
+$$
+\sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n
+$$
+
+$$
+x=\frac {-b\pm\sqrt{b^2 - 4ac}} {2a}
+$$
 
 ### Code
 ```cpp
@@ -54,6 +71,7 @@ flowchart TD
     C --> |Repeat|A
 ```
 ### Tables
+
 | A | B | AND |
 |---|---|-----|
 | 0 | 0 | 0 |
