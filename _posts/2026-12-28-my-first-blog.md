@@ -8,21 +8,21 @@ mermaid: true
 
 
 > This is a warning
-{: prompt-warning}
+{: .prompt-warning}
 
 > This is a tip
-{: prompt-tip}
+{: .prompt-tip}
 
 > This is info
-{: prompt-info}
+{: .prompt-info}
 
 > This is danger
-{: prompt-danger}
+{: .prompt-danger}
 <!-- 
-{: prompt-tip}
-{: prompt-info}
-{: prompt-warning}
-{: prompt-danger}
+{: .prompt-tip}
+{: .prompt-info}
+{: .prompt-warning}
+{: .prompt-danger}
 -->
 
 <!-- paste images -->
